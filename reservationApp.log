@@ -1,0 +1,96 @@
+2025-07-20 18:02:32,080 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:02:32,081 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : 93F-nUj8jQW-SjiPZnZisJ1xrGqqtp9Dwl1JPec6ciY, vedansh
+2025-07-20 18:02:32,209 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:02:32,312 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:03:36,220 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:03:36,221 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg, vedansh
+2025-07-20 18:03:36,322 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:03:36,442 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg == token recieved in request dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg
+2025-07-20 18:03:36,443 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:06:16,513 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:06:16,538 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg, vedansh
+2025-07-20 18:06:16,714 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:06:16,859 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg == token recieved in request dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg
+2025-07-20 18:06:16,861 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:14:17,128 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:14:17,129 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg, vedansh
+2025-07-20 18:14:17,273 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:14:17,427 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg == token recieved in request dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg
+2025-07-20 18:14:17,427 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:17:41,660 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:17:41,661 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg, vedansh
+2025-07-20 18:17:41,758 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:17:41,989 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg == token recieved in request dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg
+2025-07-20 18:17:41,990 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:22:57,920 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:22:57,921 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg, vedansh
+2025-07-20 18:22:58,028 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:22:58,174 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg == token recieved in request dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg
+2025-07-20 18:22:58,176 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:23:30,903 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:23:30,904 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg, vedansh
+2025-07-20 18:23:31,008 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:23:31,121 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg == token recieved in request dPqnOshIyZDIiWriHd36mtq4k24g-wr_B1b8fNI10Jg
+2025-07-20 18:23:31,122 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:28:26,647 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:28:26,648 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : j_IBvoatiFzItMzU0cEHOYHN4-lo-qu438dmRu9JqCU, vedansh
+2025-07-20 18:28:26,749 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:28:26,869 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db j_IBvoatiFzItMzU0cEHOYHN4-lo-qu438dmRu9JqCU == token recieved in request j_IBvoatiFzItMzU0cEHOYHN4-lo-qu438dmRu9JqCU
+2025-07-20 18:28:26,869 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:30:39,810 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:30:39,811 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : Xg8xmda29fAk-a7ow20kTp6jNi8EeYrPMPiZ2RtrPyE, vedansh
+2025-07-20 18:30:40,026 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:30:40,242 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db Xg8xmda29fAk-a7ow20kTp6jNi8EeYrPMPiZ2RtrPyE == token recieved in request Xg8xmda29fAk-a7ow20kTp6jNi8EeYrPMPiZ2RtrPyE
+2025-07-20 18:30:40,243 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:36:12,460 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:36:12,461 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : vYJY5TznPRig8Tv6UsiUD5d44KXpwV6rrOBFWucX0WI, vedansh
+2025-07-20 18:36:12,586 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:36:12,792 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db vYJY5TznPRig8Tv6UsiUD5d44KXpwV6rrOBFWucX0WI == token recieved in request vYJY5TznPRig8Tv6UsiUD5d44KXpwV6rrOBFWucX0WI
+2025-07-20 18:36:12,792 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:37:08,879 : INFO : bookTicketService : execute : decode request has started
+2025-07-20 18:37:08,880 : INFO : bookTicketService : execute : decode request finished
+2025-07-20 18:37:08,881 : INFO : bookTicketService : pre_execute : pre execution started
+2025-07-20 18:37:08,881 : INFO : bookTicketService : execute : pre execution finished successfuly
+2025-07-20 18:37:08,882 : INFO : bookMovieUsecase : register_actions : register action started ..
+2025-07-20 18:37:08,882 : INFO : bookMovieUsecase : register_actions : register action completed successfully ..
+2025-07-20 18:37:08,883 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:37:08,883 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk, girish_29
+2025-07-20 18:37:08,977 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='girish_29';
+2025-07-20 18:37:09,069 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:37:37,592 : INFO : bookTicketService : execute : decode request has started
+2025-07-20 18:37:37,593 : INFO : bookTicketService : execute : decode request finished
+2025-07-20 18:37:37,594 : INFO : bookTicketService : pre_execute : pre execution started
+2025-07-20 18:37:37,595 : INFO : bookTicketService : execute : pre execution finished successfuly
+2025-07-20 18:37:37,596 : INFO : bookMovieUsecase : register_actions : register action started ..
+2025-07-20 18:37:37,597 : INFO : bookMovieUsecase : register_actions : register action completed successfully ..
+2025-07-20 18:37:37,598 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:37:37,599 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk, vedansh
+2025-07-20 18:37:37,717 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:37:37,883 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk == token recieved in request VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk
+2025-07-20 18:37:37,884 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:37:37,885 : INFO : bookMovieAdapter : execute : req_details --> {'showid': '2', 'NumberOfSeats': 5}
+2025-07-20 18:37:38,019 : INFO : bookMovieAdapter : execute : sql_statement --> select available_seats FROM show_table WHERE show_id='2';
+2025-07-20 18:37:38,200 : INFO : bookMovieAdapter : execute : available_seats_from_db --> 30
+2025-07-20 18:37:38,367 : INFO : bookMovieAdapter : execute : sql_statement for bookMovie --> insert into booking_table values('6f9cdbc7-5cb6-4faf-b834-6e2d75d0b376', 'vedansh', '2', 5, 'PENDING');
+2025-07-20 18:37:38,613 : INFO : bookMovieAdapter : execute : req_details --> {'showid': '2', 'NumberOfSeats': 5}
+2025-07-20 18:37:38,778 : INFO : bookMovieAdapter : execute : sql_statement --> select available_seats FROM show_table WHERE show_id='2';
+2025-07-20 18:37:38,949 : INFO : bookMovieAdapter : execute : available_seats_from_db --> 30
+2025-07-20 18:38:22,561 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:38:22,669 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk, girish_29
+2025-07-20 18:38:22,778 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='girish_29';
+2025-07-20 18:38:22,939 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:38:36,245 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:38:36,246 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk, vedansh
+2025-07-20 18:38:36,407 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:38:36,520 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk == token recieved in request VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk
+2025-07-20 18:38:36,521 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:38:59,731 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:38:59,732 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk, vedansh
+2025-07-20 18:38:59,855 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:38:59,971 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk == token recieved in request VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk
+2025-07-20 18:38:59,972 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
+2025-07-20 18:39:00,319 : INFO : tokenAuthAdapter : execute : TokenAuth validation started 
+2025-07-20 18:39:00,319 : INFO : tokenAuthAdapter : execute : The token and userid decoded values are : VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk, vedansh
+2025-07-20 18:39:00,408 : INFO : tokenAuthAdapter : execute : The sql statement to be executed is: select accetoken FROM login_session WHERE userid='vedansh';
+2025-07-20 18:39:00,522 : INFO : tokenAuthAdapter : execute : token authentication is successfull as token from db VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk == token recieved in request VcZ2t6PbloyOtKPPaZk5Q8J5DDmuf0OqCJ9vyp_6sXk
+2025-07-20 18:39:00,523 : INFO : tokenAuthAdapter : execute : TokenAuth validation completed 
